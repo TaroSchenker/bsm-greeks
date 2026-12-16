@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bsm-greeks"
+version = "1.0.0"
+description = "Zero-dependency textbook Black-Scholes-Merton, CRR American binomial, implied volatility, and options strategy payoff calculator library and CLI."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [
+  { name = "Taro Schenker", email = "contact@optionstradingsimulator.com" }
+]
+keywords = [
+  "black-scholes",
+  "options-pricing",
+  "greeks",
+  "implied-volatility",
+  "binomial-tree",
+  "crr",
+  "covered-call",
+  "iron-condor",
+  "quantitative-finance",
+  "education"
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Education",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Education",
+  "Topic :: Scientific/Engineering :: Mathematics"
+]
+
+[project.urls]
+Homepage = "https://optionstradingsimulator.com/"
+Documentation = "https://optionstradingsimulator.com/how-prices-are-calculated/"
+Calculator = "https://optionstradingsimulator.com/black-scholes-calculator/"
+Repository = "https://github.com/TaroSchenker/bsm-greeks"
+Issues = "https://github.com/TaroSchenker/bsm-greeks/issues"
+
+[project.scripts]
+bsm-greeks = "bsm_greeks.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
